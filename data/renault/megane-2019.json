@@ -1,0 +1,56 @@
+{
+  "id": "renault-megane-2019",
+  "marka": "Renault",
+  "model": "Megane",
+  "godiste": 2019,
+  "tip_karoserije": "Hečbek",
+  "motorizacije": [
+    { "naziv": "1.5 dCi 115", "gorivo": "dizel", "snaga_ks": 115, "prosecna_potrosnja_l100km": 4.5 },
+    { "naziv": "1.3 TCe 140", "gorivo": "benzin", "snaga_ks": 140, "prosecna_potrosnja_l100km": 6.2 }
+  ],
+  "slike": [
+    { "src": "/images/cars/megane-1.webp", "alt": "Renault Megane 2019, pogled spreda" }
+  ],
+  "ai_sazetak": "Renault Megane IV je hvaljen zbog dizajna i vozačkih osobina, uz vrlo ekonomičan 1.5 dCi motor. Najveće zamerke vlasnika idu na osetljivu elektroniku i kvalitet pojedinih plastičnih delova enterijera.",
+  "prednosti": [
+    "Atraktivan dizajn",
+    "Dobra dinamika vožnje",
+    "Ekonomičan dCi motor",
+    "Kvalitetan multimedijalni sistem (R-Link 2)"
+  ],
+  "mane": [
+    "Osetljiva elektronika",
+    "Tvrd komfor na lošijim putevima",
+    "Skuplji originalni delovi"
+  ],
+  "najcesci_kvarovi": [
+    { "naziv": "Senzor kolenastog vratila", "ucestalost": "retko", "prosecan_trosak_eur": 120 },
+    { "naziv": "Kvačilo kod TCe motora", "ucestalost": "povremeno", "prosecan_trosak_eur": 450 }
+  ],
+  "prosecna_potrosnja": "4.5 - 6.2 L/100km",
+  "prosecni_troskovi_odrzavanja": "Umereni, oko 200-300 EUR godišnje",
+  "pouzdanost": 76,
+  "ocena_vlasnika": 4.0,
+  "broj_ocena": 198,
+  "ponovna_kupovina_procenat": 71,
+  "najcesce_teme": [
+    "Lep dizajn",
+    "Ekonomičan",
+    "Osetljiva elektronika",
+    "Dobar multimedijalni sistem"
+  ],
+  "faq": [
+    { "pitanje": "Da li je Renault Megane 2019 pouzdan?", "odgovor": "Pogonski sklop je pouzdan, ali elektronski sistemi zahtevaju pažljiviju proveru pri kupovini polovnog vozila." },
+    { "pitanje": "Koliko troši Megane?", "odgovor": "Dizel varijanta troši u proseku 4.5 L/100km, benzinska oko 6.2 L/100km." },
+    { "pitanje": "Koji motor je najbolji?", "odgovor": "1.5 dCi 115 je najbalansiraniji izbor za svakodnevnu vožnju." },
+    { "pitanje": "Da li je skup za održavanje?", "odgovor": "Umereno - originalni delovi su nešto skuplji nego kod nekih konkurenata." },
+    { "pitanje": "Koji su najčešći kvarovi?", "odgovor": "Povremeni problemi sa kvačilom kod benzinske varijante i osetljivi senzori." },
+    { "pitanje": "Da li se isplati kupiti polovan Megane?", "odgovor": "Da, uz proveru istorije servisa elektronskih sistema." }
+  ],
+  "izvori": [
+    { "naziv": "Auto-forum.rs", "url": "https://example.com/auto-forum/megane" },
+    { "naziv": "Polovniautomobili.com iskustva", "url": "https://example.com/polovni/megane" }
+  ],
+  "popularan": false,
+  "datum_dodavanja": "2026-06-10"
+}

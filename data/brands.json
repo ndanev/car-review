@@ -1,0 +1,6 @@
+[
+  { "slug": "renault", "naziv": "Renault", "broj_modela": 2 },
+  { "slug": "volkswagen", "naziv": "Volkswagen", "broj_modela": 1 },
+  { "slug": "bmw", "naziv": "BMW", "broj_modela": 0 },
+  { "slug": "audi", "naziv": "Audi", "broj_modela": 0 }
+]

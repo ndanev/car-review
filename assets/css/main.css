@@ -1,0 +1,93 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: 'Space Grotesk';
+  src: local('Space Grotesk');
+  font-display: swap;
+}
+
+:root,
+.dark {
+  --c-ink: 11 14 18;
+  --c-ink-soft: 16 20 26;
+  --c-ink-surface: 23 28 36;
+  --c-ink-border: 35 42 52;
+  --c-mist: 243 241 236;
+  --c-mist-dim: 166 172 181;
+  --c-mist-faint: 107 114 128;
+  color-scheme: dark;
+}
+
+.light {
+  --c-ink: 250 249 247;
+  --c-ink-soft: 243 241 237;
+  --c-ink-surface: 255 255 255;
+  --c-ink-border: 228 224 217;
+  --c-mist: 26 29 33;
+  --c-mist-dim: 90 96 105;
+  --c-mist-faint: 138 143 150;
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+body {
+  @apply bg-ink text-mist font-body antialiased;
+  background-image:
+    radial-gradient(circle at 50% -10%, rgba(192,133,82,0.10), transparent 55%);
+  background-attachment: fixed;
+}
+
+::selection {
+  background: rgba(192, 133, 82, 0.35);
+  color: #fff;
+}
+
+.glass {
+  @apply bg-ink-surface/70 backdrop-blur-xl border border-ink-border;
+}
+
+.card {
+  @apply bg-ink-surface border border-ink-border rounded-xl2 shadow-card transition-colors duration-300;
+}
+
+.card:hover {
+  @apply border-bronze/30;
+}
+
+.eyebrow {
+  @apply text-xs uppercase tracking-[0.18em] text-bronze font-mono;
+}
+
+.btn-primary {
+  @apply inline-flex items-center justify-center gap-2 rounded-full bg-bronze px-6 py-3 font-medium text-ink transition-all duration-300 hover:bg-bronze-light hover:shadow-glow active:scale-[0.98];
+}
+
+.btn-ghost {
+  @apply inline-flex items-center justify-center gap-2 rounded-full border border-ink-border px-6 py-3 font-medium text-mist transition-all duration-300 hover:border-bronze/50 hover:text-bronze;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+[tabindex]:focus-visible {
+  outline: 2px solid #C08552;
+  outline-offset: 2px;
+  border-radius: 4px;
+}

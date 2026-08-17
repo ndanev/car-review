@@ -1,0 +1,61 @@
+{
+  "id": "volkswagen-golf-7",
+  "marka": "Volkswagen",
+  "model": "Golf 7",
+  "godiste": 2016,
+  "tip_karoserije": "Hečbek",
+  "motorizacije": [
+    { "naziv": "1.6 TDI 110", "gorivo": "dizel", "snaga_ks": 110, "prosecna_potrosnja_l100km": 4.3 },
+    { "naziv": "1.4 TSI 125", "gorivo": "benzin", "snaga_ks": 125, "prosecna_potrosnja_l100km": 5.9 }
+  ],
+  "slike": [
+    { "src": "/images/cars/golf7-1.png", "alt": "Volkswagen Golf 7, pogled spreda tri-četvrt" },
+    { "src": "/images/cars/golf7-2.jpg", "alt": "Volkswagen Golf 7, enterijer i tabla" }
+  ],
+  "ai_sazetak": "Volkswagen Golf 7 važi za jedan od najpouzdanijih kompaktnih hečbekova na tržištu polovnih automobila. Vlasnici izdvajaju kvalitet izrade i dugovečnost motora, dok se povremeno pominju problemi sa DSG menjačem kod ranijih godišta.",
+  "prednosti": [
+    "Izuzetan kvalitet izrade",
+    "Dugovečan motor uz redovno održavanje",
+    "Visoka vrednost pri preprodaji",
+    "Široka dostupnost delova i servisa"
+  ],
+  "mane": [
+    "DSG menjač zahteva redovnu zamenu ulja",
+    "Skuplji delovi u odnosu na Renault/Škoda konkurenciju",
+    "EA189 dizel afera kod starijih motora"
+  ],
+  "najcesci_kvarovi": [
+    { "naziv": "DSG mehatronik", "ucestalost": "povremeno", "prosecan_trosak_eur": 600, "opis": "Preventivna zamena ulja na 60.000 km smanjuje rizik." },
+    { "naziv": "Zupčasti kaiš / lanac", "ucestalost": "retko", "prosecan_trosak_eur": 350 },
+    { "naziv": "Senzori za parking", "ucestalost": "retko", "prosecan_trosak_eur": 80 }
+  ],
+  "prosecna_potrosnja": "4.3 - 5.9 L/100km",
+  "prosecni_troskovi_odrzavanja": "Umereni do viši, oko 250-400 EUR godišnje",
+  "pouzdanost": 88,
+  "ocena_vlasnika": 4.5,
+  "broj_ocena": 512,
+  "ponovna_kupovina_procenat": 86,
+  "najcesce_teme": [
+    "Kvalitetna izrada",
+    "Pouzdan",
+    "Skuplje održavanje",
+    "Odlična vožnja na duge relacije",
+    "DSG zahteva servis na vreme"
+  ],
+  "faq": [
+    { "pitanje": "Da li je Volkswagen Golf 7 pouzdan?", "odgovor": "Da, jedan je od najpouzdanijih u klasi, posebno uz redovno održavanje i poštovanje servisnih intervala." },
+    { "pitanje": "Koliko troši Golf 7?", "odgovor": "TDI varijanta troši u proseku 4.3 L/100km, TSI benzinska oko 5.9 L/100km." },
+    { "pitanje": "Koji motor je najbolji?", "odgovor": "1.6 TDI 110 je najpopularniji zbog kombinacije pouzdanosti i niske potrošnje." },
+    { "pitanje": "Da li je skup za održavanje?", "odgovor": "Nešto skuplji od francuskih konkurenata, ali i dalje razumljiv za klasu vozila." },
+    { "pitanje": "Koji su najčešći kvarovi?", "odgovor": "DSG mehatronik kod automatskih menjača, ako se ne poštuje interval zamene ulja." },
+    { "pitanje": "Da li se isplati kupiti polovan Golf 7?", "odgovor": "Da, posebno zbog visoke vrednosti pri preprodaji i dostupnosti servisa i delova." }
+  ],
+  "izvori": [
+    { "naziv": "Auto-forum.rs", "url": "https://example.com/auto-forum/golf7" },
+    { "naziv": "Reddit r/whatcarshouldIbuy", "url": "https://example.com/reddit/golf7" },
+    { "naziv": "Polovniautomobili.com iskustva", "url": "https://example.com/polovni/golf7" }
+  ],
+  "iskustva_100k_km": "Vlasnici sa preko 150.000 km uglavnom prijavljuju samo redovno održavanje. DSG menjač zahteva pažnju, ali motor i šasija pokazuju veliku dugovečnost.",
+  "popularan": true,
+  "datum_dodavanja": "2026-05-20"
+}

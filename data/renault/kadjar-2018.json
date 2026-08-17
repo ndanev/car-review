@@ -1,0 +1,61 @@
+{
+  "id": "renault-kadjar-2018",
+  "marka": "Renault",
+  "model": "Kadjar",
+  "godiste": 2018,
+  "tip_karoserije": "SUV",
+  "motorizacije": [
+    { "naziv": "1.5 dCi 110", "gorivo": "dizel", "snaga_ks": 110, "prosecna_potrosnja_l100km": 4.8 },
+    { "naziv": "1.3 TCe 140", "gorivo": "benzin", "snaga_ks": 140, "prosecna_potrosnja_l100km": 6.9 }
+  ],
+  "slike": [
+    { "src": "/images/cars/kadjar-1.png", "alt": "Renault Kadjar 2018, pogled spreda tri-četvrt" },
+    { "src": "/images/cars/kadjar-2.jpg", "alt": "Renault Kadjar 2018, enterijer" }
+  ],
+  "ai_sazetak": "Renault Kadjar 1.5 dCi je jedan od najekonomičnijih SUV modela u svojoj klasi. Vlasnici najviše hvale potrošnju, udobnost i pouzdanost dizel motora, dok se najčešće kritikuju infotainment sistem i sitni elektronski problemi nakon 100.000 km.",
+  "prednosti": [
+    "Vrlo niska potrošnja goriva",
+    "Udoban za duže vožnje",
+    "Prostran prtljažnik",
+    "Pouzdan dCi motor"
+  ],
+  "mane": [
+    "Spor i zbunjujući infotainment sistem",
+    "Plastika nižeg kvaliteta u enterijeru",
+    "Slabije osrednje ubrzanje"
+  ],
+  "najcesci_kvarovi": [
+    { "naziv": "EGR ventil", "ucestalost": "povremeno", "prosecan_trosak_eur": 180, "opis": "Tipično posle 120.000 km kod dizel varijante." },
+    { "naziv": "Senzori parkinga", "ucestalost": "retko", "prosecan_trosak_eur": 90 },
+    { "naziv": "Multimedija zamrzavanje", "ucestalost": "cesto", "prosecan_trosak_eur": 0, "opis": "Rešava se update-om softvera." }
+  ],
+  "prosecna_potrosnja": "4.8 - 6.9 L/100km u zavisnosti od motorizacije",
+  "prosecni_troskovi_odrzavanja": "Niski do umereni, redovan servis oko 150-250 EUR godišnje",
+  "pouzdanost": 82,
+  "ocena_vlasnika": 4.2,
+  "broj_ocena": 341,
+  "ponovna_kupovina_procenat": 78,
+  "najcesce_teme": [
+    "Veoma ekonomičan",
+    "Udoban",
+    "Pouzdan",
+    "Odličan za porodicu",
+    "Elektronika ume da pravi probleme"
+  ],
+  "faq": [
+    { "pitanje": "Da li je Renault Kadjar 2018 pouzdan?", "odgovor": "Da, posebno dCi dizel motor pokazuje dobru pouzdanost. Najčešći problemi su vezani za elektroniku, a ne za pogonski sklop." },
+    { "pitanje": "Koliko troši Renault Kadjar?", "odgovor": "U proseku između 4.8 L/100km (dizel) i 6.9 L/100km (benzin), u zavisnosti od stila vožnje." },
+    { "pitanje": "Koji motor je najbolji izbor?", "odgovor": "Za duže relacije i nižu potrošnju, 1.5 dCi 110 je najpopularniji izbor među vlasnicima." },
+    { "pitanje": "Da li je skup za održavanje?", "odgovor": "Ne, troškovi redovnog servisa su umereni u poređenju sa konkurencijom u klasi." },
+    { "pitanje": "Koji su najčešći kvarovi?", "odgovor": "EGR ventil kod dizel motora i povremeno zamrzavanje multimedijalnog sistema, koje se obično rešava ažuriranjem softvera." },
+    { "pitanje": "Da li se isplati kupiti polovan Kadjar?", "odgovor": "Da, uz proveru istorije servisa i EGR sistema kod dizel varijanti, Kadjar predstavlja solidnu kupovinu u SUV segmentu." }
+  ],
+  "izvori": [
+    { "naziv": "Auto-forum.rs", "url": "https://example.com/auto-forum/kadjar" },
+    { "naziv": "Reddit r/whatcarshouldIbuy", "url": "https://example.com/reddit/kadjar" },
+    { "naziv": "Polovniautomobili.com iskustva", "url": "https://example.com/polovni/kadjar" }
+  ],
+  "iskustva_100k_km": "Vlasnici koji su prešli preko 100.000 km uglavnom prijavljuju samo standardno održavanje - zamenu kvačila i EGR ventila, bez ozbiljnijih kvarova motora ili menjača.",
+  "popularan": true,
+  "datum_dodavanja": "2026-06-01"
+}
